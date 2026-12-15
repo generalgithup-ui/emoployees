@@ -1,1 +1,4 @@
 # emoployees
+
+email  = admin@gmail.com
+pass = 12345
